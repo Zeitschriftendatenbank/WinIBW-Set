@@ -164,3 +164,15 @@ SET.prototype = {
             return messageText;
         }
 };
+
+var WinIBWPlugins = typeof WinIBWPlugins === 'undefined' ? [] : WinIBWPlugins;
+
+WinIBWPlugins.push({
+    id: 'set',
+    requires: [{ id: 'logger' }],
+    isReady: function () {
+        return typeof SET !== 'undefined' && SET !== null &&
+            typeof SET.nextTit === 'function';
+    }
+});
+
