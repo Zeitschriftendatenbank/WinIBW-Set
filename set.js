@@ -172,7 +172,7 @@ WinIBWPlugins.push({
     requires: [{ id: 'logger' }],
     isReady: function () {
         return typeof SET !== 'undefined' && SET !== null &&
-            typeof SET.nextTit === 'function';
+            typeof SET.prototype.nextTit === 'function';
     }
 });
 
